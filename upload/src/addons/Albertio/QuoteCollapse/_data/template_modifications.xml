@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<template_modifications>
+    <modification type="public" template="bb_code_tag_quote" modification_key="Albertio_QuoteCollapse_collapse_script" description="Adds the ability to collapse &lt;blockquote&gt;" execution_order="10" enabled="1" action="str_replace">
+        <find><![CDATA[<xf:css src="bb_code.less" />]]></find>
+        <replace><![CDATA[$0
+<xf:js>
+	XF.extendObject(XF.phrases, {
+		click_to_expand: "{{ phrase('click_to_expand')|escape('js') }}",
+		click_to_collapse: "{{ phrase('click_to_collapse')|escape('js') }}"
+	});
+</xf:js>
+<xf:js src="Albertio/QuoteCollapse/quote-expand-toggle.js" min="1" />]]></replace>
+    </modification>
+</template_modifications>

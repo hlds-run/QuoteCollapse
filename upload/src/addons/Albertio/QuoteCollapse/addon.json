@@ -1,0 +1,16 @@
+{
+    "legacy_addon_id": "",
+    "title": "Quote Collapse",
+    "description": "Adds the ability to collapse <blockquote>",
+    "version_id": 1000070,
+    "version_string": "1.0.0",
+    "dev": "Albertio",
+    "dev_url": "https://hlds.run/members/41/",
+    "extra_urls": {
+        "GitHub": "https://github.com/hlds-run/QuoteCollapse"
+    },
+    "require": {
+        "XF": [2030000, "XenForo 2.3+"]
+    },
+    "icon" : "fa-quotes"
+}
